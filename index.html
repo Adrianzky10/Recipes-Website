@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        iRecipes
+        <div><i class="fa-solid fa-utensils"></i></div>
+      </h1>
+
+      <form class="search-box" id="searchForm">
+        <input
+          type="text"
+          name="query"
+          placeholder="Search recipes..."
+          id="searchInput"
+        />
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </form>
+    </header>
+
+    <!-- FILTER -->
+    <section class="filter main-container">
+      <div class="filter-group">
+        <label for="cuisineFilter">Cuisine</label>
+        <select id="cuisineFilter">
+          <option value="all">All Cuisine</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="ratingFilter">Rating</label>
+        <select id="ratingFilter">
+          <option value="all">All Rating</option>
+          <option value="4">Rating 4 ke atas</option>
+          <option value="4.5">Rating 4.5 ke atas</option>
+          <option value="5">Rating 5</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- GRID CONTENT -->
+    <section class="recipes-grid main-container">
+      <!-- Card -->
+      <!-- <div class="recipes-card">
+        <img src="https://cdn.dummyjson.com/recipe-images/1.webp" alt="" />
+        <div class="card-info">
+          <h3 class="title">Classic Margherita Pizza</h3>
+          <p class="cuisin">Italian</p>
+          <div class="rating">
+            <span class="rating-star">★</span>
+            <span>4.5</span>
+          </div>
+          <p class="tags">Italian, Pizza</p>
+        </div>
+      </div> -->
+
+      <!-- RESEP AKAN MUNCUL DISINI OLEH JAVASCRIPT -->
+    </section>
+    <div id="showMoreBtn">
+      <i class="fa-solid fa-angles-down"></i>
+      <p>Tampilkan Lebih Banyak</p>
+    </div>
+    <footer class="footer">
+      <div class="footer-container main-container">
+        <div class="footer-logo">
+          <h2>iRecipes <i class="fa-solid fa-utensils"></i></h2>
+        </div>
+        <div class="footer-links">
+          <a href="/recipes.html">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+        </div>
+        <div class="footer-credit">
+          <p>&copy; 2026 iRecipes Adrian Dwi. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL DETAIL RECIPE -->
+    <div class="modal" id="recipeModal">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">&times;</button>
+
+        <img id="modalImage" alt="Recipe Image" />
+
+        <div class="modal-body">
+          <h2 id="modalTitle"></h2>
+          <p class="modal-cuisine" id="modalCuisine"></p>
+
+          <div class="modal-rating">
+            <span>★</span>
+            <span id="modalRating"></span>
+          </div>
+
+          <p class="modal-tags" id="modalTags"></p>
+
+          <h3>Ingredients</h3>
+          <ul id="modalIngredients"></ul>
+
+          <h3>Instructions</h3>
+          <ol id="modalInstructions"></ol>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://kit.fontawesome.com/d338050f88.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/recipes.js"></script>
+  </body>
+</html>
